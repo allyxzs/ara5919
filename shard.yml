@@ -1,0 +1,10 @@
+name: ara5919
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Field Pests & Diseases Curator — Collection of natural enemies and biological control (ARA 5919, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara5919:
+    main: src/main.cr
